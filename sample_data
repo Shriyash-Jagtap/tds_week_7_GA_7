@@ -1,0 +1,1 @@
+employee_id,department,region,performance_score,years_experience,satisfaction_rating\nEMP001,IT,Middle East,60.63,4,3.7\nEMP002,Sales,Africa,64.31,4,3.6\nEMP003,Marketing,Asia Pacific,71.17,13,3.4\nEMP004,Operations,Asia Pacific,85.61,3,3.8\nEMP005,Sales,Middle East,63.25,9,3.5
